@@ -1,7 +1,7 @@
 {
-  "versionCode": 5,
-  "versionName": "1.5",
+  "versionCode": 6,
+  "versionName": "1.6",
   "apk": "https://raw.githubusercontent.com/sp1225/fatkey/main/FatKey.apk",
   "dict": "https://raw.githubusercontent.com/sp1225/fatkey/main/dict.txt",
-  "note": "网络镜像自动容错"
+  "note": "功能顶栏：主题/符号/表情/编辑/语音/收起"
 }
