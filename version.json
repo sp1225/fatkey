@@ -1,7 +1,7 @@
 {
-  "versionCode": 8,
-  "versionName": "2.0",
+  "versionCode": 9,
+  "versionName": "2.1",
   "apk": "https://raw.githubusercontent.com/sp1225/fatkey/main/FatKey.apk",
   "dict": "https://raw.githubusercontent.com/sp1225/fatkey/main/dict.txt",
-  "note": "界面重做：渐变背景、键面角标、长按出符号"
+  "note": "月亮键展开符号"
 }
