@@ -1,7 +1,7 @@
 {
-  "versionCode": 6,
-  "versionName": "1.6",
+  "versionCode": 7,
+  "versionName": "1.7",
   "apk": "https://raw.githubusercontent.com/sp1225/fatkey/main/FatKey.apk",
   "dict": "https://raw.githubusercontent.com/sp1225/fatkey/main/dict.txt",
-  "note": "功能顶栏：主题/符号/表情/编辑/语音/收起"
+  "note": "中文态加分词键"
 }
